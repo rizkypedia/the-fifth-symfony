@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This project has been archived and is no longer actively maintained.
+> The source code is preserved for historical and educational purposes.
+
 # General
 
 This is a basic Symfony 5 setup based on
